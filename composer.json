@@ -1,0 +1,43 @@
+{
+    "name": "sourcecodeguy1/laravel-pulse-mcp",
+    "description": "MCP server for Laravel Pulse — expose slow queries, failed jobs, exceptions, and server stats to AI agents like Claude",
+    "type": "library",
+    "keywords": ["laravel", "pulse", "mcp", "ai", "claude", "model-context-protocol", "monitoring", "devtools"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Julio Sandoval",
+            "email": "julio.sandoval.engineer@gmail.com",
+            "homepage": "https://juliowebmaster.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/console": "^11.0|^12.0",
+        "illuminate/support": "^11.0|^12.0",
+        "laravel/pulse": "^1.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0",
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Sourcecodeguy1\\LaravelPulseMcp\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Sourcecodeguy1\\LaravelPulseMcp\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Sourcecodeguy1\\LaravelPulseMcp\\LaravelPulseMcpServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
