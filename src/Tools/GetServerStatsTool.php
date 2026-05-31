@@ -20,8 +20,8 @@ class GetServerStatsTool extends Tool
     {
         return [
             'type'       => 'object',
-            'properties' => new \stdClass(),
-            'required'   => new \stdClass(),
+            'properties' => [],
+            'required'   => [],
         ];
     }
 

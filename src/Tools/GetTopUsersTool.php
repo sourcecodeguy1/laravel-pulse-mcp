@@ -30,7 +30,7 @@ class GetTopUsersTool extends Tool
                     'description' => 'Time period: "1_hour", "6_hours", "24_hours", "7_days" (default: "24_hours").',
                 ],
             ],
-            'required'   => new \stdClass(),
+            'required'   => [],
         ];
     }
 

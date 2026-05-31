@@ -12,6 +12,11 @@ abstract class Tool
 
     abstract public function execute(array $arguments): string;
 
+    protected function emptyRequired(): array
+    {
+        return [];
+    }
+
     protected function periodToTimestamp(string $period): int
     {
         return match ($period) {

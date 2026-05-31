@@ -30,7 +30,7 @@ class GetCacheStatsTool extends Tool
                     'description' => 'Number of top cache keys to return (default: 10).',
                 ],
             ],
-            'required'   => new \stdClass(),
+            'required'   => [],
         ];
     }
 

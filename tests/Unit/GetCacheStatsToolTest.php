@@ -30,10 +30,10 @@ class GetCacheStatsToolTest extends TestCase
         $this->assertSame('object', $schema['type']);
     }
 
-    public function test_input_schema_properties_is_object_not_array(): void
+    public function test_input_schema_required_is_array(): void
     {
         $schema = $this->tool->getInputSchema();
-        $this->assertInstanceOf(\stdClass::class, $schema['required']);
+        $this->assertIsArray($schema['required']);
     }
 
     public function test_period_property_is_defined(): void
